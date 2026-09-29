@@ -3,3 +3,5 @@
 .aws/
 *.pem
 .env*
+secrets.toml*
+**/.streamlit/secrets.toml
