@@ -1,0 +1,5 @@
+# Never track credentials from the home directory
+.ssh/
+.aws/
+*.pem
+.env*
